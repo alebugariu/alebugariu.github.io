@@ -1,14 +1,16 @@
 Since March 2026, I am a postdoctoral researcher at the [University of Zürich](https://www.ifi.uzh.ch/), Switzerland, advised by [Prof. Dr. Alberto Bacchelli](https://www.ifi.uzh.ch/en/zest/team/sback.html). Before that, I was a postdoctoral researcher at the [Max Planck Institute for Software Systems (MPI-SWS)](https://www.mpi-sws.org/), Kaiserslautern, Germany, advised by [Prof. Dr. Rupak Majumdar](https://people.mpi-sws.org/~rupak/). 
 
 ### Research Interests
-My research work focuses on automatically ensuring and increasing the **correctness** (i.e., soundness and completeness/precision), **consistency**, and **performance** of various types of software systems, from program analysis tools (such as static analyzers, SMT solvers, and deductive verifiers) to large language models (LLMs).
+My research work focuses on automatically ensuring and increasing the **correctness** (i.e., soundness and completeness/precision), **consistency**, and **performance** of various types of software systems, from program analysis tools (such as static analyzers, SMT solvers, and deductive verifiers) to large language models (LLMs). 
 
 ### Student Projects
 I am happy to advise students for their Bachelor or Master theses, practical work, research projects, or internships. 
 
 Currently available projects:
-[Issue2UnitTest: Automatically Generating Unit Tests from Issue Reports](assets/pdf/projects/Issue2UnitTest.pdf)
-
+* Issue2UnitTest: Automatically Generating Unit Tests from Issue Reports
+* Strongest Postcondition Generation via Specification Partitioning
+* Incorrectness Estimation in Automatically-generated Code
+  
 If you would prefer to work on a different topic, please contact me and we will define together a suitable project.
   
 
