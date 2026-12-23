@@ -36,7 +36,7 @@ If you would prefer to work on a different topic, please contact me and we will 
 * [Automatically Testing Implementations of Numerical Abstract Domains](assets/pdf/papers/BugariuWuestholzChristakisMueller18.pdf), **A. Bugariu**, V. Wüstholz, M. Christakis, P. Müller, *Automated Software Engineering (ASE)*, 2018
 
 ### Service
-* CAV'27, OOPSLA’27,'24, FSE'27, ICSE'27,'26, HEASE'27, PLDI'26 SRC, ISSTA'26, FSE'26 IVR, ASE'26,'25, SOAP'24, ICSE’24 AEC, ECOOP’23 ERC, ECOOP’23 AEC, Fuzzing’22 AEC, PLDI’22 AEC, CAV’21 AEC, PLDI’21 AEC: PC member
+* CAV'27, OOPSLA’27,'24, FSE'27, ICSE'27,'26, HEASE'27, SOAP'27,'24, PLDI'26 SRC, ISSTA'26, FSE'26 IVR, ASE'26,'25, ICSE’24 AEC, ECOOP’23 ERC, ECOOP’23 AEC, Fuzzing’22 AEC, PLDI’22 AEC, CAV’21 AEC, PLDI’21 AEC: PC member
 * STTT'25, TOSEM'25,'24, TOSEM’22 Replicated Computational Results: Reviewer
 * ETH Zürich Hiring Committee for Computer Science’21: Scientific staff representative
 * PLDI’19, ECOOP/PLDI’17: Student volunteer
